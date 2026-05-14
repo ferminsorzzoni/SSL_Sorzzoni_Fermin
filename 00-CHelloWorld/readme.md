@@ -1,0 +1,3 @@
+- Compilador: GCC
+- Versión del compilador: 16.1.1
+- Versión del lenguaje: C23 (202311L)
